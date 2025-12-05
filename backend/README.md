@@ -1,6 +1,6 @@
-# Lead Management Backend - Java + SpringBoot
+# Dr. Blythe Backend - Spring Boot API
 
-This is the backend for the Lead project
+This is the backend API for the Dr. Blythe medical management system, built with Spring Boot and Java. It provides RESTful endpoints for managing doctors, patients, appointments, and related operations.
 
 ## Setup Environment Variables for Liquibase, Azure, Beacon and Scheduler
 
